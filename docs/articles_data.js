@@ -31138,11 +31138,1174 @@ window.ARTICLES_DATA = [
     "date_added": "2026-11-23T08:35:53.940620+00:00",
     "title_zh": "",
     "abstract_zh": ""
+  },
+  {
+    "title": "Does Capital Inspire Governance Reform? Evidence Using Sustainable Investment",
+    "authors": "",
+    "abstract": "Posted by Jitendra Aswani (MIT Sloan) and Roberto Rigobon (MIT Sloan), on Sunday, November 29, 2026 Editor's Note: Jitendra Aswani is a Post-Doctoral Associate and Roberto Rigobon is the Society of Sloan Fellows Professor of Applied Economics at MIT Sloan. This post is based on their recent paper . Do governance arrangements shape corporate outcomes, or do they merely reflect them? The question runs through much of the empirical work in corporate governance. In their study of the entrenchment index, Bebchuk, Cohen and Ferrell (2009) show that firms with more entrenching provisions, such as staggered boards and poison pills, have lower Tobin’s Q. They are careful about direction: low-value firms may adopt entrenchment, and entrenchment may also keep them low-value. Using timing and firm fixed effects, they show that the correlation is not fully explained by low-value firms choosing those provisions. We face the same two-way problem in a newer setting and address it with a different tool. In our work, we take this concern to a newer setting: sustainable debt. When a firm raises capital in the sustainable bond market, does it change how it is governed? Or do firms that already govern ",
+    "keywords": [
+      "Academic Research",
+      "corporate finance",
+      "corporate sustainability",
+      "Debt",
+      "ESG"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/29/does-capital-inspire-governance-reform-evidence-using-sustainable-investment/?utm_source=rss&utm_medium=rss&utm_campaign=does-capital-inspire-governance-reform-evidence-using-sustainable-investment",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Sun, 29 Nov 2026 12:30:09 +0000",
+    "id": "4c4f28730fec6151",
+    "topics": [
+      "公司治理",
+      "债券市场"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "2026-11-29",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:27.716839+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Private Capital and Arbitration—A Natural Fit?",
+    "authors": "James Freeman and Tom Jokelson / A&O Shearman",
+    "abstract": "Posted by James Freeman and Tom Jokelson, A&O Shearman, on Saturday, November 28, 2026 Editor's Note: James Freeman and Tom Jokelson are Partners at A&O Shearman. This post is based on an A&O Shearman memorandum by Mr. Freeman, Mr. Jokelson, Arun Mal, and Richard Wells, all at A&O Shearman. As private capital investments expand globally in volume and complexity toward a projected USD32 trillion market by 2030, alternative asset managers are increasingly turning to arbitration to manage the resulting disputes. In this article, we examine recent dispute trends, explore how arbitration aligns with the sector’s distinctive needs, and offer practical guidance to help participants ensure they are “dispute ready.” The private capital boom and the shifting dispute landscape It is well known that private capital has experienced remarkable growth over the past decade. A diverse range of market participants, including private equity, sovereign wealth, infrastructure managers, and dedicated family offices, are deploying capital across an ever-wider array of geographies, asset classes, and deal structures. While this expansion unlocks opportunity, it also introduces heightened risk, in line wit",
+    "keywords": [
+      "Practitioner Publications",
+      "Arbitration",
+      "investments",
+      "M&A",
+      "private capital"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/28/private-capital-and-arbitration-a-natural-fit/?utm_source=rss&utm_medium=rss&utm_campaign=private-capital-and-arbitration-a-natural-fit",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Sat, 28 Nov 2026 12:30:08 +0000",
+    "id": "7bf1bea34afadca4",
+    "topics": [
+      "非银机构",
+      "私募信贷"
+    ],
+    "primary_topic": "非银机构",
+    "publish_date_norm": "2026-11-28",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:29.132005+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Proposed SEC Rule on Rescinding Shareholder Proposal Rule 14a-8 and Amending Rule 14a-4: A Comment from Cooley",
+    "authors": "",
+    "abstract": "Posted by Brad Goldberg, Amanda Weiss, and Michael Mencher, Cooley LLP, on Friday, November 27, 2026 Editor's Note: Brad Goldberg is a Partner and Amanda Weiss and Michael Mencher are Special Counsels at Cooley LLP. This post is based on a comment letter by Cooley LLP submitted to the U.S. Securities and Exchange Commission regarding the proposed rescission of Rule 14a-8 governing shareholder proposals and amendments to Rule 14a-4. This post is based on a comment letter submitted to the SEC regarding the SEC’s proposal on Rescinding Shareholder Proposal Rule 14a-8 and Amending Rule 14a-4, by Cooley LLP. Below is the text of the letter with minor adjustments to eliminate the correspondence-related parts. We appreciate the opportunity to comment on the proposed amendments to Rule 14a-4, as set forth in Section II.B of Release No. 34-106383 (the “Proposing Release”). We support the Commission’s effort to expand the circumstances under which a company may exercise, with respect to proxies it receives, discretionary voting authority on proposals that will be presented at a shareholder meeting but not included in the company’s proxy materials, while continuing to provide shareholders wit",
+    "keywords": [
+      "Practitioner Publications",
+      "Proxy season",
+      "Regulations",
+      "Rule 14a-8",
+      "Shareholder proposals"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/27/proposed-sec-rule-on-rescinding-shareholder-proposal-rule-14a-8-and-amending-rule-14a-4-a-comment-from-cooley/?utm_source=rss&utm_medium=rss&utm_campaign=proposed-sec-rule-on-rescinding-shareholder-proposal-rule-14a-8-and-amending-rule-14a-4-a-comment-from-cooley",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Fri, 27 Nov 2026 12:32:07 +0000",
+    "id": "90114e0dddf5e25b",
+    "topics": [
+      "公司治理",
+      "证券法",
+      "金融监管"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "2026-11-27",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:30.588711+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Unanimous, Twice: What Nvidia’s Reversal Teaches Boards About Culture, Codes, and the Cost of Indispensability",
+    "authors": "Preston L. Pugh / Crowell & Moring LLP",
+    "abstract": "Posted by Preston L. Pugh, Crowell & Moring LLP, on Thursday, November 26, 2026 Editor's Note: Preston L. Pugh is a Partner at Crowell & Moring LLP. “Culture eats strategy for breakfast,” the line attributed to Peter Drucker goes. What gets said less often is who serves the meal. In most organizations, the board does, not through the values statements it approves, but through the decisions it makes when those values become expensive. Over a span of 16 days in November, Nvidia’s board made two such decisions. Both were unanimous. They pointed in opposite directions. I have spent much of my career on the inside of organizations after trust has broken down, as the monitor appointed under a federal consent decree between the Equal Employment Opportunity Commission and a national trucking company, as the monitor of a cargo handling company on the New York Harbor waterfront appointed by the bi state commission that regulates the waterfront, as a member of the monitor team at a casino resort outside Boston, and as lead counsel on more than 100 internal investigations, many involving C suite executives and reported directly to boards and special committees. I have also served on nonprofit ",
+    "keywords": [
+      "Practitioner Publications",
+      "Board of Directors",
+      "CEOs",
+      "NVIDIA",
+      "Shareholders"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/26/unanimous-twice-what-nvidias-reversal-teaches-boards-about-culture-codes-and-the-cost-of-indispensability/?utm_source=rss&utm_medium=rss&utm_campaign=unanimous-twice-what-nvidias-reversal-teaches-boards-about-culture-codes-and-the-cost-of-indispensability",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Thu, 26 Nov 2026 12:30:06 +0000",
+    "id": "69386a2620d9af0e",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "2026-11-26",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:31.975883+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "SEC Disclosure Reform: Reframing Pay Disclosure Beyond Accounting Conventions",
+    "authors": "Stafford Schmidt / FW Cook",
+    "abstract": "Posted by Stafford Schmidt, FW Cook, on Wednesday, November 25, 2026 Editor's Note: Stafford Schmidt is a Consultant at FW Cook. This post is based on his FW Cook memorandum. On November 13, 2026, the Securities and Exchange Commission (SEC) proposed a significant overhaul of its executive and director compensation disclosure requirements, including changes that would alter the relationship between reported compensation and existing accounting conventions. In several areas, the proposal selectively departs from accounting treatment where it could conflict with portraying the compensation opportunity as intended by the company and its compensation committee. These differences are most apparent in the proposed treatment of equity compensation, but also arise elsewhere in the proposed rules. The Summary Compensation Table (SCT) has historically relied heavily on established accounting concepts to measure reported compensation, including Accounting Standards Codification (ASC) Topic 718, which governs the accounting for stock based compensation. The SEC is proposing to replace the SCT with separate Earned Compensation and Granted Compensation Tables, distinguishing compensation outcome",
+    "keywords": [
+      "Practitioner Publications",
+      "Disclosure",
+      "Executive Compensation",
+      "Pay disclosure",
+      "SEC"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/25/sec-disclosure-reform-reframing-pay-disclosure-beyond-accounting-conventions/?utm_source=rss&utm_medium=rss&utm_campaign=sec-disclosure-reform-reframing-pay-disclosure-beyond-accounting-conventions",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Wed, 25 Nov 2026 12:32:36 +0000",
+    "id": "c81487f4bcd6f09b",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "2026-11-25",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:33.470320+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Ninth Circuit Reverses Lower Court, Enjoining Enforcement of SB 261 and SB 253 Scope 3 Emissions Disclosure Requirements",
+    "authors": "",
+    "abstract": "Posted by Ari Micah Selman, Rick R. Rothman, and Hannah Ritter, Morgan Lewis & Bockius LLP, on Wednesday, November 25, 2026 Editor's Note: Ari Micah Selman an Rick R. Rothman are Partners and Hannah Ritter is an Associate at Morgan Lewis & Bockius LLP. This post is based on their Morgan Lewis memorandum. Key Takeaways The court enjoined SB 253’s Scope 3 emissions disclosure requirement, which was scheduled to take effect in 2027, and all of SB 261, on First Amendment compelled speech grounds. Companies are no longer obligated to comply with SB 253’s Scope 3 requirement or with SB 261’s climate risk reporting requirements. The Ninth Circuit remanded the Scope 3 severability question to the district court. Meanwhile, SB 253’s Scope 1 and Scope 2 disclosure requirements are not enjoined and remain in effect, though their ultimate status will turn on the district court’s severability ruling. Companies that have been complying with SB 253’s Scope 1 and 2 disclosures should continue to track developments and plan for future reporting. The decision does not impact the November 10, 2026 reporting deadline. (more…)",
+    "keywords": [
+      "Practitioner Publications",
+      "Disclosure",
+      "emissions",
+      "Ninth Circuit",
+      "SB 253",
+      "SB 261"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/25/ninth-circuit-reverses-lower-court-enjoining-enforcement-of-sb-261-and-sb-253-scope-3-emissions-disclosure-requirements/?utm_source=rss&utm_medium=rss&utm_campaign=ninth-circuit-reverses-lower-court-enjoining-enforcement-of-sb-261-and-sb-253-scope-3-emissions-disclosure-requirements",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Wed, 25 Nov 2026 12:30:38 +0000",
+    "id": "846ab1128c74ccb4",
+    "topics": [
+      "绿色金融"
+    ],
+    "primary_topic": "绿色金融",
+    "publish_date_norm": "2026-11-25",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:34.836838+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "What Boards Need to Know About the White House Accord",
+    "authors": "Joe Link and Richard Jackson / EY",
+    "abstract": "Posted by Joe Link and Richard Jackson, EY, on Tuesday, November 24, 2026 Editor's Note: Joe Link is the Vice Chair of Assurance, and Richard Jackson is the Americas Assurance Chief Technology Officer at EY. This post is based on their EY memorandum. In brief The White House Accord underscores the importance of independent evaluation and board oversight as part of effective AI governance. As AI becomes more autonomous, boards play a critical role in challenging assumptions and scrutinizing the effectiveness of controls and safeguards. More active board oversight can help organizations manage AI risk effectively while supporting innovation, growth and long term value. Artificial intelligence (AI) is becoming more autonomous and more deeply embedded across the enterprise, raising the stakes for how organizations govern its use. With AI systems increasingly integrated into business processes and decision making, organizations need confidence that governance is working as intended and that emerging risks are being managed effectively. (more…)",
+    "keywords": [
+      "Practitioner Publications",
+      "AI",
+      "AI Governance",
+      "AI oversight",
+      "Board of Directors"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/24/what-boards-need-to-know-about-the-white-house-accord/?utm_source=rss&utm_medium=rss&utm_campaign=what-boards-need-to-know-about-the-white-house-accord",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Tue, 24 Nov 2026 12:32:38 +0000",
+    "id": "8aa0bcfe21606216",
+    "topics": [
+      "AI",
+      "公司治理"
+    ],
+    "primary_topic": "AI",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:36.427117+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "How to Keep M&A Purchase Price and Earnout Disputes on the Fast Track and Out of Court",
+    "authors": "",
+    "abstract": "Posted by Frank J. Favia, Jonathan A. Dhanawade, and Joseph A. Castelluccio, Mayer Brown LLP, on Tuesday, November 24, 2026 Editor's Note: Frank J. Favia , Jonathan A. Dhanawade , and Joseph A. Castelluccio are Partners at Mayer Brown LLP. This post is based on a Mayer Brown memorandum by Mr Favia, Mr. Dhanawade, Mr. Castelluccio, Andrew J. Stanger , Ameer I. Ahmad , and Jon-Paul A. Bernard , all at Mayer Brown. When buyers and sellers agree that an independent accountant will settle disputes over purchase price adjustments (PPAs) and earnouts in M&A agreements, they expect a quick, final answer, not a lawsuit. Yet in Delaware, these disputes are increasingly landing in court. In the past, the issue has typically come up in a handful of reported Delaware opinions each year, but so far in 2026, it has appeared in at least 15 opinions. This Legal Update explains what dealmakers and their advisors need to know from these recent opinions, and how to tighten PPA and earnout dispute provisions in response. Sending PPA and earnout disputes to an accounting firm or other expert for alternative dispute resolution (ADR), commonly called an “expert determination” or, more precisely, an “accou",
+    "keywords": [
+      "Practitioner Publications",
+      "ADR",
+      "Delaware law",
+      "M&A",
+      "PPA"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/24/how-to-keep-ma-purchase-price-and-earnout-disputes-on-the-fast-track-and-out-of-court/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-keep-ma-purchase-price-and-earnout-disputes-on-the-fast-track-and-out-of-court",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Tue, 24 Nov 2026 12:30:22 +0000",
+    "id": "3c67f17bbef61086",
+    "topics": [
+      "司法和执法"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:38.070351+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Nvidia’s U-Turn",
+    "authors": "",
+    "abstract": "Posted by Lucian Bebchuk (Harvard Law School), on Monday, November 23, 2026 Editor's Note: Lucian Bebchuk is the James Barr Ames Professor of Law, Economics, and Finance and Director of the Program on Corporate Governance at Harvard Law School. About a week ago, on November 17, the chair of Nvidia’s board of directors stated that “The Nvidia board unanimously accepted his resignation and does not intend to reinstate Jensen as CEO.” In a sharp U-turn earlier today, Nvidia announced the decision of its board of directors to reinstate Jensen Huang immediately as CEO. Nvidia’s board of directors might have felt pressured by the sharp decline in stock price following the firing, and by the support for Huang expressed by President Trump. And the board of directors might feel vindicated now by the sharp stock price increase this morning following the announcement. It might be that the board of directors might now feel that its earlier decision to fire Huang was mistaken. In this case, the current reinstatement is intended to correct an earlier error. But can BOTH the earlier firing decision and the subsequent reinstatement decision be justified? The two appear to be inconsistent. As expla",
+    "keywords": [
+      "Practitioner Publications",
+      "Board of Directors",
+      "Donald Trump",
+      "NVIDIA",
+      "Shareholders"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/23/nvidias-u-turn/?utm_source=rss&utm_medium=rss&utm_campaign=nvidias-u-turn",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Mon, 23 Nov 2026 17:36:34 +0000",
+    "id": "192d5ad91aac0fa6",
+    "topics": [
+      "公司治理"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "2026-11-23",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:39.670924+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Less Disclosure, Not Less Information: Defining Essential Executive Compensation Disclosure",
+    "authors": "Mike Kesner and Silvana Nuzzo / Pay Governance LLC",
+    "abstract": "Posted by Mike Kesner and Silvana Nuzzo, Pay Governance LLC, on Monday, November 23, 2026 Editor's Note: Mike Kesner is a Partner and Silvana Nuzzo is a Principal at Pay Governance LLC. This post is based on their Pay Governance memorandum. Key Takeaways The policy question is shifting. If SEC requirements are reduced, companies will need to decide which information remains essential to investors rather than simply defaulting to the new legal minimum. The answer is not today’s full disclosure framework. The opportunity is to retain the information investors use to evaluate pay and performance while removing duplication, boilerplate and low value process detail. A practical alternative is available. The Essential Executive Compensation Dashboard is a standardized two page exhibit that works with the Summary Compensation Table to preserve decision useful information in a shorter, more visual format. (more…)",
+    "keywords": [
+      "Practitioner Publications",
+      "Compensation disclosure",
+      "Disclosure",
+      "Executive Compensation",
+      "SEC"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/23/less-disclosure-not-less-information-defining-essential-executive-compensation-disclosure/?utm_source=rss&utm_medium=rss&utm_campaign=less-disclosure-not-less-information-defining-essential-executive-compensation-disclosure",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Mon, 23 Nov 2026 12:32:12 +0000",
+    "id": "9f08003ef78dc94d",
+    "topics": [
+      "公司治理"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "2026-11-23",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:41.186038+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "2026 Activism Retrospective",
+    "authors": "",
+    "abstract": "Posted by Sean Brownridge, Julia Kim, and Lucas Wherry, Cooley LLP, on Monday, November 23, 2026 Editor's Note: Sean Brownridge is a Partner, Julia Kim is a Special Counsel, and Lucas Wherry is an Associate at Cooley LLP. This post is based on their Cooley memorandum. Activism in 2026 was cautious. The activism landscape saw the expansion of certain strategies and the contraction of others, with investors adapting to a volatile backdrop. As the market whipsawed, geopolitics suffered from conflict, inflation- and trade-related uncertainty persisted, and AI sparked performance dispersion, activists retreated from big-ticket proxy fights and governance-centric campaigns, instead intensifying strategic and operational initiatives at their portfolio companies. Over the course of the 2026 proxy season at Russell 3000 companies, only one contested election where the activist was seeking board representation resulted in a seat. More narrowly, no “blue-chip” activist ran a fight during the season and ballot box activism chilled around ongoing universal proxy rule disappointment for investors, voting fragmentation, and deepening attempts to regulate the investment community. The limited prox",
+    "keywords": [
+      "Practitioner Publications",
+      "Activism",
+      "AI",
+      "Private equity",
+      "Proxy season"
+    ],
+    "url": "https://corpgov.law.harvard.edu/2026/11/23/2026-activism-retrospective/?utm_source=rss&utm_medium=rss&utm_campaign=2026-activism-retrospective",
+    "source": "Harvard Law School Forum on Corporate Governance",
+    "publish_date": "Mon, 23 Nov 2026 12:30:35 +0000",
+    "id": "dda208f4add00465",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "2026-11-23",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:42.763497+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Gibson Dunn Discusses SEC Fiscal Year 2026 Enforcement Results",
+    "authors": "martinyerovi",
+    "abstract": "On November 10, 2026, the SEC announced its enforcement results for fiscal year 2026: 348 total enforcement actions, consisting of 235 standalone actions, 47 follow-on administrative proceedings, and 66 delinquent-filing proceedings. The Commission obtained orders for approximately $1.095 billion in monetary relief — $752 million in disgorgement and prejudgment interest and $343 million in civil penalties and returned approximately $731 million to more than 250,000 harmed investors. The figures are lower than FY 2025 on nearly every measure, as Director Woodcock, who stepped into his role in May 2026, previewed in September when he called FY 2026 a “transition year.” The announcement emphasizes the Division’s new units and process reforms, along with a focus on cooperation and remediation going forward. Chairman Atkins stated in the press release: “Enforcement actions and financial remedies are important measures of activity, but they are not the only or most telling measures.” Director Woodcock reinforced the point in remarks the same day at the A.A. Sommer Lecture, noting that “activity and effectiveness are not the same.” His central message was forward-looking: “we have all the",
+    "keywords": [
+      "Securities Regulation",
+      "Uncategorized",
+      "Advisers and Funds",
+      "insider trading",
+      "Offering Fraud",
+      "SEC",
+      "SEC Enforcement",
+      "Securities and Exchange Commission",
+      "securities enforcement",
+      "securities fraud"
+    ],
+    "url": "https://clsbluesky.law.columbia.edu/2026/11/30/gibson-dunn-discusses-sec-fiscal-year-2026-enforcement-results/",
+    "source": "Columbia Law School Blogs (CLS Blue Sky Blog)",
+    "publish_date": "Mon, 30 Nov 2026 05:05:06 +0000",
+    "id": "b996b7b11af1aab1",
+    "topics": [
+      "司法和执法"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-30",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:44.131746+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Covington Discusses Ninth Circuit Decision on California Emissions Disclosure Requirements",
+    "authors": "martinyerovi",
+    "abstract": "On November 9, 2026, the U.S. Court of Appeals for the Ninth Circuit declined to enjoin California’s Scope 1 and Scope 2 greenhouse gas (“GHG”) emissions disclosure requirements – effectively greenlighting the requirement one day before initial reports are due. However, the court held that California’s Scope 3 emissions disclosure and climate-related financial risk reporting requirements each likely violate the First Amendment and must be preliminarily enjoined. Covered entities must still comply with the requirement to report Scope 1 and Scope 2 GHG emissions to the California Air Resources Board (“CARB”) by the Tuesday, November 10, 2026 deadline. The Ninth Circuit directed the Central District of California to determine on remand whether the Scope 3 requirement can be severed from the rest of SB 253. Background In 2023, California adopted the Climate Corporate Data Accountability Act (“SB 253”) to require covered entities with more than $1 billion in annual revenue that do business in California to disclose Scope 1 emissions (from sources they directly control), Scope 2 emissions (from their purchased energy), and Scope 3 emissions (arising indirectly from across their value cha",
+    "keywords": [
+      "corporate disclosue",
+      "California climate law",
+      "Climate Corporate Data Accountability Act",
+      "emissions disclosure",
+      "SB 253",
+      "Scope 1 emissions",
+      "Scope 3 emissions",
+      "Scopre 2 emissions"
+    ],
+    "url": "https://clsbluesky.law.columbia.edu/2026/11/30/covington-discusses-ninth-circuit-decision-on-california-emissions-disclosure-requirements/",
+    "source": "Columbia Law School Blogs (CLS Blue Sky Blog)",
+    "publish_date": "Mon, 30 Nov 2026 05:01:30 +0000",
+    "id": "4fe4e0d21c42d456",
+    "topics": [
+      "绿色金融"
+    ],
+    "primary_topic": "绿色金融",
+    "publish_date_norm": "2026-11-30",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:45.529473+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Cleary Discusses Equity Perpetuals and KPI Contracts",
+    "authors": "martinyerovi",
+    "abstract": "On November 3, 2026, perpetual contracts on individual equity securities (Equity Perpetuals) became eligible to trade for the first time on CFTC-regulated exchanges, after filings by several designated contract markets (DCMs) to list them as security futures were approved by the CFTC. [1] The approvals follow related SEC notice registrations and rule filings, as well as parallel CFTC and SEC approvals of contracts tied to corporate key performance indicators (KPIs). On the same day that the Equity Perpetual contracts were approved, an industry group sued to vacate the approvals. Background: Crypto Perpetual Contracts and Commission Statements on Equity Perpetuals A perpetual contract is a cash-settled derivative with no expiration date that uses periodic funding payments to keep its price aligned with the underlier. (When a perpetual contract trades above the spot price, those with long positions make funding payments while those with short positions receive funding payments, and vice versa – for further information, please see our client alert regarding perpetual contracts here .) In May, the CFTC approved KalshiEX LLC’s listing of perpetual contracts that reference the spot price",
+    "keywords": [
+      "Finance & Economics",
+      "CFTC-Regulated Exchanges",
+      "Commodity Futures Trading Commission",
+      "Equity Perpetuals",
+      "SEC",
+      "Securities and Exchange Commission"
+    ],
+    "url": "https://clsbluesky.law.columbia.edu/2026/11/25/cleary-discusses-equity-perpetuals-and-kpi-contracts/",
+    "source": "Columbia Law School Blogs (CLS Blue Sky Blog)",
+    "publish_date": "Wed, 25 Nov 2026 05:01:22 +0000",
+    "id": "5b6ff1ab59654fc5",
+    "topics": [
+      "司法和执法"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-25",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:47.009387+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Don’t Mess with the Texas Business Court",
+    "authors": "renholding",
+    "abstract": "Like many Texans, I am excited about what comes next after the November 3 elections. As a corporate law professor and a member of the Texas bar, however, I worry about what happens next to the Texas Business Court and the judges who preside over it. Over the past few years, the Texas legislature and governor reshaped Texas corporate law by not only passing a package of amendments to the Texas Business Organizations Code but also establishing the Texas Business Court. Some of these amendments have been controversial, including giving corporations the ability to set a 3% ownership threshold for derivative suits and a codified mega-business judgment rule presumption that would apply to conflicted transactions. Rolling back these amendments are probably not high on the newly elected officials’ wish list, but even if the amendments are controversial, the Texas Business Court is not. However, the changing of the guard in the governor’s office put the future of the court at risk because Governor-elect Gina Hinojosa will have to make affirmative decisions earlier rather than later. Currently, the business court has 10 trial court judges who sit in five judicial divisions in the largest cit",
+    "keywords": [
+      "Corporate Governance",
+      "business court",
+      "delaware",
+      "Dexit",
+      "Nevada",
+      "Texas",
+      "Texas Business Court",
+      "Texas Business Organizations Code"
+    ],
+    "url": "https://clsbluesky.law.columbia.edu/2026/11/24/dont-mess-with-the-texas-business-court/",
+    "source": "Columbia Law School Blogs (CLS Blue Sky Blog)",
+    "publish_date": "Tue, 24 Nov 2026 05:05:46 +0000",
+    "id": "e653b8569fbe67cc",
+    "topics": [
+      "司法和执法"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:48.576001+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Paul Weiss Discusses the Antitrust Landscape for Algorithmic Pricing",
+    "authors": "martinyerovi",
+    "abstract": "Private litigation and Department of Justice Antitrust Division (“DOJ”) enforcement activity regarding common algorithmic pricing tools have increased in recent years. Specifically, private plaintiffs and the DOJ have brought cases alleging that defendants are violating the Sherman Act by using software systems that analyze supply and demand data and recommend or—in some cases—set prices based on those data. These cases allege that competitors that use a common algorithmic pricing tool or submit data to common intermediary are able to maintain prices above a competitive level as a result. This client alert highlights key recent decisions and distills practical takeaways from those rulings. [1] Algorithmic pricing cases are highly fact- and allegation-specific, and the case law is developing. We will continue to monitor trends as additional courts and enforcement authorities weigh in and cases progress. However, certain practical takeaways are emerging from the early decisions: Per se Some courts have treated algorithmic pricing that relies on competitors’ sensitive, non-public information as per se illegal. Other courts have applied the rule of reason to this conduct or deferred on",
+    "keywords": [
+      "Antitrust",
+      "algorithmic pricing",
+      "Dai v. SAS Inst. Inc.",
+      "DOJ Antitrust",
+      "Duffy v. Yardi Sys.",
+      "Gibson v. Cendyn Grp.",
+      "In re MultiPlan Health Ins. Provider",
+      "In re RealPage",
+      "Inc.",
+      "LLC",
+      "Model Training"
+    ],
+    "url": "https://clsbluesky.law.columbia.edu/2026/11/24/paul-weiss-discusses-the-antitrust-landscape-for-algorithmic-pricing-key-decisions-and-takeaways/",
+    "source": "Columbia Law School Blogs (CLS Blue Sky Blog)",
+    "publish_date": "Tue, 24 Nov 2026 05:01:05 +0000",
+    "id": "d8e8a6d9f7cba507",
+    "topics": [
+      "司法和执法"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:49.841837+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Rethinking Corporate Attribution in the United Kingdom after Section 250 of the Crime and Policing Act 2026",
+    "authors": "Federica Zazzaro",
+    "abstract": "Since 29 June 2026, any offence committed by a senior manager acting within the actual or apparent scope of their authority may be attributed to the organisation on whose behalf they act. Section 250 of the Crime and Policing Act 2026 extends the ‘senior manager’ attribution test, introduced in 2023 for economic crime, to the criminal law as a whole, without providing for a compliance defence or requiring that the organisation derive any benefit from the offence.",
+    "keywords": [],
+    "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/11/rethinking-corporate-attribution-united-kingdom-after-section-250-crime-and",
+    "source": "Oxford Business Law Blog",
+    "publish_date": "Mon, 11/30/2026 - 12:00",
+    "id": "c8fff13f51d6f71f",
+    "topics": [
+      "司法和执法"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-30",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:51.299295+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Egypt’s Untraceable Shareholder Problem and the Limits of Capital Restructuring",
+    "authors": "Mohamed Sameh Mostafa",
+    "abstract": "Consider an investor who agrees to acquire 99.6% of an Egyptian company’s shares. The price is settled, the necessary corporate approvals are obtainable, and the remaining condition is straightforward: the buyer wants complete ownership. Yet the transaction cannot deliver it. The remaining 0.4% belongs to two untraceable shareholders who may have died, leaving unidentified heirs. The problem is unattainable consent, not minority resistance. Egyptian law provides no general compulsory-acquisition mechanism for untraceable shares.",
+    "keywords": [],
+    "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/11/egypts-untraceable-shareholder-problem-and-limits-capital-restructuring",
+    "source": "Oxford Business Law Blog",
+    "publish_date": "Fri, 11/27/2026 - 12:00",
+    "id": "6c9f75d0a7d262ad",
+    "topics": [
+      "公司治理",
+      "破产法",
+      "公司并购"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "2026-11-27",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:52.692902+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "The first AI opinion and the bargaining position it assumes (Like Company v Google, C‑250/25)",
+    "authors": "Thibault Schrepel",
+    "abstract": "Montesquieu held that anyone who has power is tempted to abuse it, until something stops them. Good character is not enough, he added, since even virtue needs limits. Only the arrangement of things can make ‘power check power’ (The Spirit of the Laws, Book XI, chapter 4). He had kings and parliaments in mind, but the idea reduces to one question for any relationship in which one side can hurt the other. Does the weaker side have a means of saying no that is actually effective?",
+    "keywords": [],
+    "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/11/first-ai-opinion-and-bargaining-position-it-assumes-company-v-google-c-25025",
+    "source": "Oxford Business Law Blog",
+    "publish_date": "Thu, 11/26/2026 - 12:00",
+    "id": "0e2fd003cd0d63b8",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "2026-11-26",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:54.019841+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Spilt Inc - Why the EU is Constitutionally Incapable of Maintaining Its Own Company Forms",
+    "authors": "Chris Thomale",
+    "abstract": "The recent EU Inc proposal has sparked considerable debate, including on this blog, over its potential benefits for start-ups and venture capital investment. The discussion has so far been dominated by proponents of the initiative, but more sceptical voices have recently emerged.",
+    "keywords": [],
+    "url": "https://blogs.law.ox.ac.uk/oblb/blog-post/2026/11/spilt-inc-why-eu-constitutionally-incapable-maintaining-its-own-company",
+    "source": "Oxford Business Law Blog",
+    "publish_date": "Wed, 11/25/2026 - 12:00",
+    "id": "4a31d5c688e3e40e",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "2026-11-25",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:55.495000+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Lost in Transition: Financial Barriers to New Technologies -- by Philippe Aghion, Antonin Bergeaud, Maarten De Ridder, John Van Reenen",
+    "authors": "",
+    "abstract": "Advanced economies are reshaped by transitions from old to new technological paradigms. These transitions rely on complementary innovations that spread new technologies across industries. What happens when a financial crisis disrupts investment in these innovations? Using a Schumpeterian endogenous growth model with financial frictions, we show that investment in new technologies is more sensitive to tighter financial conditions than investment in mature technologies. The key mechanism is path dependence: firms build expertise in the technologies they previously developed, leading young firms to self-select into emerging technologies. As young firms are more financially constrained, shocks to financing disproportionately depress innovation in new technologies. We validate this mechanism using causal evidence on green patenting by German firms around the Global Financial Crisis. The aggregate fraction of patenting in carbon reducing technologies stagnated after the crisis. Quantifying our model using the causal estimates from the micro data implies that the slowdown of the sorting of young firms into new technologies accounts for about a fifth of the macro trends in such green innov",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36061#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "e7508ff0dc761bc3",
+    "topics": [
+      "绿色金融"
+    ],
+    "primary_topic": "绿色金融",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:56.862590+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years -- by Jeffrey D. Sachs",
+    "authors": "",
+    "abstract": "For twelve thousand years, the size and distribution of humanity were set less by land area than by the means of replacing the nitrogen each harvest removed. This paper classifies food systems by how they replaced it: fallow, manure, sown legumes, flooding and paddy, human excreta and, after 1913, industrial fertilizer. It maps them on the HYDE 3.5 grid from 100 CE to 1900 and tests implied yields and densities against historical records. Population was checked mainly by high mortality, not by land scarcity. Surplus per farm household was similar across systems, but surplus per square kilometer was 35 to 120 times greater under paddy and flood farming than under long fallow, and this governed where cities and states formed. Between 88 and 96 percent of cities above 100,000 stood on intensive or mixed farming, as did 49 of the 52 polities that ever held five million subjects. From 1000 BCE to 1800, the densest 2 percent of land held 38 to 45 percent of humanity. The escape after 1800 came from organized innovation in rotations, nitrogen supply, plant breeding, mechanization and shipping, and remains incomplete in parts of South Asia and Sub- Saharan Africa.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36062#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "c7f2c71b79288512",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:58.264716+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Trade Dynamics When Tariffs are not Tariffs -- by George A. Alessandria, Shafaat Yar Khan, Armen Khederlarian, Kim J. Ruhl, Joseph B. Steinberg",
+    "authors": "",
+    "abstract": "We show that the response of U.S. imports to the tariff increases in the second Trump administration depends on the legal statute used to implement the tariffs. Imports of goods that received tariff increases in 2025 under the IEEPA statute—which were subsequently refunded with interest—fell less than imports of goods tariffed under Section 232 over the same period. We argue that the smaller elasticity of imports to IEEPA tariffs can be attributed to importers placing a positive probability on a refund, thereby reducing the expected tariff used in making decisions. Consistent with this view, we find no statistically significant change in the elasticity of imports to shipping costs, which were not subject to potential refunds. We also find the pass-through of IEEPA tariffs to producer prices is considerably lower than that of Section 232 tariffs.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36063#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "021b21d023c9b715",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:24:59.670705+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Managing Drug Use Through Administrative Burden: Evidence from Medicaid -- by Abby E. Alpert, Ruochen Sun",
+    "authors": "",
+    "abstract": "Social safety net programs that allocate benefits to low-income individuals typically rely on administrative hurdles, rather than prices, to ration access. We study the impact of prior authorization, one of the most widely used non-price mechanisms for managing prescription drug use in Medicaid. We introduce a Regression-Discontinuity (RD) design leveraging age-based discontinuities in prior authorization restrictions to isolate its impact on utilization from other features of insurance design. Children below (or above) a certain age must obtain prior authorization for the same drugs that children on the other side of the age cutoff can fill without prior authorization. These age cutoffs vary across plans within a state, providing a unique source of identification. We find significant reductions in prescription drug use and spending for ADHD drugs. Using novel plan-level data on prior authorization approval criteria, which allows us to identify patients eligible for treatment, we show that these effects are primarily driven by the administrative hassles of the prior authorization process rather than by improved targeting of treatment.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36064#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "160eb1d93f2c17f2",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:01.115569+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "A Macroeconomic Model of the Cross-Section of Currencies -- by Aleksei Oskolkov, Diego J. Perez",
+    "authors": "",
+    "abstract": "We study the cross-section of currencies using a macroeconomic model that admits a two-factor structure of exchange rates. The factors combine global output shocks and financial shocks that reprice risk. Countries’ exposures depend on their commodity exports and dollar asset holdings. Estimating the model-implied factor structure, we find substantial heterogeneity in the drivers of dollar exchange rates. Currencies of economies with high commodity exposure or low dollar assets respond to global output and risk shocks, whereas those of countries with low commodity exposure and high dollar assets are less volatile and mostly driven by idiosyncratic shocks.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36066#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "8be11602870ccc99",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:02.545645+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Who Benefits from Remote Work? -- by Abhinav Gupta, Arpit Gupta, Elena Simintzi",
+    "authors": "",
+    "abstract": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work suitability, we find the productivity benefits of remote work are higher for startups than established firms. This differential is consistent with two channels: labor market scaling and equity compensation. Remote startups experience substantially higher hiring rates than remote established firms, overcoming geographical hiring constraints for talent acquisition, and may align incentives for remote workers through equity compensation. Our findings suggest that remote work alleviates key disadvantages that young firms face in hiring, expanding, and competing for talent, while established firms experience challenges when adopting remote working practices.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36067#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "f584026b322bef62",
+    "topics": [
+      "公司并购",
+      "因果推断"
+    ],
+    "primary_topic": "公司并购",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:03.956766+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Middle Powers and a Rupturing Global Order -- by George Cui, Nicolas Fernandez-Arias, Pierre-Olivier Gourinchas, Gee Hee Hong, Nan Li, Andrea F. Presbitero, Petia Topalova, Shihangyin (Frank) Zhang, Robert Zymek",
+    "authors": "",
+    "abstract": "Can middle powers—economies that are not large enough to be great powers themselves, but capable of influencing global outcomes through cooperation and coalition building—sustain trade cooperation if trade fragmentation were to intensify? We find that following the April 2025 US tariff announcement many middle powers strengthened trade ties and expanded preferential trade agreements among themselves while reducing their exposure to the US. Using a quantitative trade model, we show that a coalition of middle powers can raise its welfare in a hypothetical environment in which economies set tariffs unilaterally to maximize their own welfare. We consider two coalition strategies: tariff coordination and deeper internal integration. While the former is easier to sustain, deeper integration delivers larger benefits and is positive-sum. Both types of coalition become self-enforcing once they reach sufficient economic mass, suggesting that a credible coalition of middle powers could chart a path back from a hypothetical ruptured global order towards global trade cooperation.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36068#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "2a4a72aa410378e1",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:05.223003+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility -- by Zachary Ward",
+    "authors": "",
+    "abstract": "A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in assortative mating, heritability, and measurement error. I test thirteen predictions of this model using linked U.S. census records for over 50 million white Americans from 1850 to 1940. Most predictions fail. First, the model is internally inconsistent. Because the model mechanically links intergenerational transmission to who marries whom, parameter estimates from biological relatives should match those from in-laws. But reconciling these estimates across states and birth cohorts requires implausible variation in genetic sorting and impossible values of heritability. Expanding the data through multiple marriage and sibling links to observe 113 education correlations across extended kin, I show that parameters estimated from biological relatives fail to predict in-law correlations, yielding a negative out-of-sample R-squared, a result also found in Sweden and Den",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36069#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "3ae9c7c622820c2d",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:06.702187+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Eliminating Limits: How Removing Asset and Income Tests Affects Older Households’ SNAP Participation -- by Melissa McInerney, Melinda S. Morrill, De Fen Hsu",
+    "authors": "",
+    "abstract": "One in five older households with gross income below 115% FPL have assets exceeding the federal SNAP limit. Most states have an additional eligibility pathway with looser criteria. Our simulations show these Broad-Based Categorical Eligibility (BBCE) expansions nearly double eligibility among older households. Leveraging staggered state adoptions, we find expansions increase older household SNAP participation by 25%. We find no evidence of increased participation among households eligible under federal rules. Rather, the largest relative impacts are among households with gross income of 115-200% FPL, most of whom are eligible only under BBCE. These results suggest expanded eligibility drives participation gains.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36070#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "e313dc0ad4bbfb0b",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:07.934361+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Who Wants Carbon Offsets? And Why It Matters -- by Matthew J. Kotchen, Andrew J. Vogt",
+    "authors": "",
+    "abstract": "Markets for carbon offsets suffer from “non-additionality,” meaning that emissions reductions would have occurred even absent the market. This has led to debate about whether carbon offsets support or undermine efforts to address climate change. We develop a model with asymmetric information about offset quality (i.e., additionality) that also captures distinctive demand-side features of these markets: offsets are not the only way to reduce emissions; buyers may differ in the degree to which they care about offset quality; demand for offsets is derived from willingness to pay for perceived emissions reductions; and additional offsets provide a global public good. We identify conditions under which markets for carbon offsets will increase or decrease net emissions, costs, and welfare. The model is general enough to capture offset markets where demand is driven by either regulatory compliance or voluntary incentives, and we find sharp differences across and within these settings. We also show how accounting for the demand side of offset markets can enable policies to eliminate perverse effects of non-additionality.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36071#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "a412397acbc9a2a3",
+    "topics": [
+      "绿色金融",
+      "金融监管"
+    ],
+    "primary_topic": "绿色金融",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:09.595997+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Union Earnings Gaps and Membership Dynamics -- by Henry S. Farber, Stephen Machin",
+    "authors": "",
+    "abstract": "This paper revisits estimation of the union-nonunion earnings gap based on the experience of job losers in the 1994-2024 Displaced Workers Survey (DWS). A central focus is placed on earnings changes associated with union status changes for full-time private sector job losers who find a new full-time private sector job. An important feature of the analysis is that we directly account for classification error in union status in order to correct the attenuation of estimates of the earnings gap. This is particularly serious when measuring earnings changes associated with union status changes in longitudinal data. Two results are highlighted. First, in the low union environment in the U.S., losers of union jobs are surprisingly likely to be union members in their new job (on the order of 60 percent). Second, estimated difference-in-difference union earnings gaps that account for classification error are substantial but asymmetric among union joiners and leavers. Union leavers suffer a substantial earnings loss relative to union stayers of about 28 percent, while union joiners enjoy a 19 percent earnings gain relative to those who remain nonunion.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36072#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "4139bb0faeb2a597",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:11.030340+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "The Impact of Medicare on Life Expectancy -- by Andrew Goodman-Bacon, Charles Hutchinson, Adriana Lleras-Muney, Joseph Price, Dahai Yue",
+    "authors": "",
+    "abstract": "This paper estimates the causal effects of Medicare on mortality rates and life expectancy among the program’s early recipients. We construct a new dataset of more than 26 million white individuals from the 1940 census who are linked to a death record through the FamilySearch Family Tree. We use Medicare’s introduction in 1966 to identify its effects on mortality rates for cohorts born between 1885 and 1915 using two pre-specified reduced-form designs: an interrupted time series and a staggered difference-in-differences. We combine short-run reduced-form estimates with a model of cohort mortality to estimate Medicare’s effects on life expectancy for a subset of these cohorts. We then use the model to investigate mechanisms and evaluate counterfactual eligibility ages. For white men, Medicare’s mortality reductions start small and grow with years of exposure to the program, increasing life expectancy at age 65 by an average of 0.58-1.64 years. Mortality reductions are larger for less-educated men but similar for high- and low-income men. The effects for white women are not robust across methods and specifications. In our counterfactual exercises, we estimate that Medicare eligibilit",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36074#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "5544f51a4d529ae1",
+    "topics": [
+      "DID",
+      "因果推断"
+    ],
+    "primary_topic": "DID",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:12.339087+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States -- by Melissa Schettini Kearney, Riley Wilson, Alden Q. Barson",
+    "authors": "",
+    "abstract": "Young adults today are much less likely to be married or have children as compared to similarly aged adults in previous decades. To shed light on these trends, we conducted a survey designed to elicit views toward marriage, children, and life priorities of nearly 8,000 adults in the United States. Survey responses reveal that among never-married adults ages 25 to 34 without children, most view marriage favorably and would like to get married, but few respondents feel a sense of urgency about doing so. A smaller share of respondents is interested in having children, and the desire to have children is highly predictive of both interest in and urgency toward marriage. Attitudes toward marriage and children are generally similar for men and women, and for those with and without college degrees, but self-identified religious respondents and political conservatives are substantially more interested in both children and marriage than those identifying as non-religious or politically liberal. There is also survey evidence consistent with a meaningful role for matching frictions in the marriage market in that there is a widespread view that dating today is exhausting and limited. To gain in",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36075#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "e9677d52cc73a6cf",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:13.650155+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Gender Disparities in the Welfare Effect of the Minimum Wage -- by Decio Coviello, Erika Deserranno, Nicola Persico",
+    "authors": "",
+    "abstract": "We study how women and men working in the same minimum-wage supported job respond to, and benefit from, a minimum wage increase. Using administrative data from a major US retailer, we find that the welfare of women increases less with the minimum wage hike than that of men, even though both attain comparable pay raises. We show that this occurs because women exert more effort in response to the minimum wage increase, driven by their greater need for job retention due to less favorable outside options. This evidence points to a generalizable mechanism whereby disparities outside the firm account for welfare disparities in the impact of an important gender-neutral policy (i.e., the minimum wage) inside the firm.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36076#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "ae865a88bc8122b6",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:15.073465+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Intermediaries, Quality Incentives, and Upgrading along Supply Chains -- by Jie Bai, Lauren F. Bergquist, Ameet Morjaria, Russell Morton, Yulu Tang",
+    "authors": "",
+    "abstract": "Many low-income countries remain concentrated in low-quality production despite substantial quality premiums in world markets. We study how domestic intermediaries shape incentives for quality upgrading and where it occurs along supply chains. In Uganda's coffee industry, we collect transaction-level prices and lab-based quality measures along the chain. We document that the quality premium falls by roughly half from the export gate to the farm gate. We develop a model in which intermediaries' buyer power and their own upgrading can both compress the premium. Buyer power distorts upgrading incentives and shifts profits away from farmers, while intermediary upgrading adds value and can benefit farmers by raising demand for low-quality coffee. To disentangle these mechanisms, we run a field experiment offering randomized, quality-contingent contracts to farmers and intermediaries to separately identify costs and markdowns. We find that buyer power plays the larger role in compressing the premium and reducing farmer profits, while intermediary upgrading benefits farmers and matters most for aggregate high-quality output. Counterfactuals show that \"cutting out the middleman\" involves a",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36077#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "1cebcfe70dcd121e",
+    "topics": [
+      "实验"
+    ],
+    "primary_topic": "实验",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:16.483735+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Algorithms for Predictive Analytics: Communication, Privacy and Weights -- by Weili Ding, Steven F. Lehrer, Tian Xie",
+    "authors": "",
+    "abstract": "Developing regulations and informing individuals on how machine learning algorithms make decisions requires a transparent metric that provides interpretable information. We propose prediction weights that measure the contribution of each observation’s outcome variable in the underlying training dataset when generating a prediction. We derive prediction weight formulas for popular econometric methods and machine learning strategies. Using data from both the film industry and housing markets, we demonstrate how prediction weights can be communicated without providing the underlying technical details of complex machine learning algorithms. Prediction weights provide an interpretable understanding of how algorithms extract information from data and can assist in determining their credibility.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36078#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "2995f7654bbe4e81",
+    "topics": [
+      "机器学习"
+    ],
+    "primary_topic": "机器学习",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:17.951804+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Nonwage Benefits at Small Firms: Evidence from Payroll Records -- by Adam Bloomfield, Nich Tremper, Sita Slavov",
+    "authors": "",
+    "abstract": "This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, and prevalence rises sharply with firm size and payroll scale and varies substantially across industries. Among firms whose first benefit is observed after their first observed payroll quarter in the sample, 84.2 percent initially exhibit exactly one benefit category, suggesting that small firms typically adopt benefits incrementally rather than as broad compensation packages. Health-related and retirement benefits are highly persistent but not static, with quarterly stop rates of 3.03 and 2.59 percent, respectively, and start rates of approximately 2.1 percent. Starts are concentrated in Q1. Direct validation indicates that the health-related and retirement benefit payroll indicators closely track underlying benefit availability. Among firms known to continuously offer",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36079#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "03fad43e4e2ce2c7",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:19.402542+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Business Incubators, Training and Entrepreneurship: Short-Term Evidence from Ghana -- by Ama B. Abeberese, Patrick O. Asuming, Ritam Chaurey",
+    "authors": "",
+    "abstract": "There has been a rise in business incubators worldwide, reflecting the view that entrepreneurship is a catalyst for growth. We conduct a randomized controlled trial to evaluate the effect of a six-month university-based incubator training program in Ghana for students interested in starting a business. Six months after the program ended, treated students were more likely to have started an operational business and reported improved business knowledge. These findings suggest that training programs can be an important channel through which incubators support entrepreneurship.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36080#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "bbe55df6cb008808",
+    "topics": [
+      "实验"
+    ],
+    "primary_topic": "实验",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:20.775741+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "External Stakeholders and the Rigor of Entrepreneurial Experimentation -- by Jennifer L. Kao, Abhishek Nagaraj",
+    "authors": "",
+    "abstract": "Startups rely on early-stage experimentation to establish the value of their ideas. They must choose between cheaper but less rigorous tests that confirm optimistic priors and more rigorous tests that better reveal their venture’s potential. Building on the recent Bayesian Entrepreneurship literature, we investigate the extent to which the rigor of these experiments depends on the degree to which external stakeholders, who are less optimistic than founders, can influence startup decision-making. We examine this prediction in the biopharmaceutical industry, where startups can choose between more vs. less rigorous clinical trials to assess product safety and efficacy. Leveraging detailed data on clinical trial rigor and a difference-indifferences design, we show that following the entry of a venture capital firm, startups conduct more rigorous trials. These patterns do not appear to be fully explained by easing capital constraints, variation in regulatory requirements, or practical and ethical constraints on trial design. Consistent with Bayesian Entrepreneurship, the shift towards rigor varies with factors that shape the gap between founder and investor priors: product novelty, comp",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36081#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "9ce361f37513c463",
+    "topics": [
+      "公司治理"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:22.458293+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Decision Theory with Degree of Membership in the State Space -- by Jeff Dominitz, Charles F. Manski",
+    "authors": "",
+    "abstract": "Classical decision theory considers a decision maker (DM) who faces a choice set C and believes that the true state of nature s* lies in a state space S. An objective function w(∙, ∙): C × S → R¹ maps actions and states into welfare. The DM wants to maximize w(∙, s*) but does not know s*. The state space specifies a labeled set of possible states. Possibility is binary: every state in S is possible and no state outside of S is possible. Thinking that this binary perspective on possibility is too rigid, we generalize the classical theory. We begin with a universe of labeled states U and a residual unlabeled state r. Classical theory associates a binary possibility indicator μ(s) with each s ∈ (U, r). The residual state r is not possible, so μ(r) = 0. The state space is S = [s ∈ U: μ(s) = 1]. We expand the range of μ to be the interval [0, 1]. Thus, μ is now a real number measuring degree of membership, a term we adopt from fuzzy set theory. The membership function μ(∙): (U, r) → [0, 1] differs substantively from but is consistent with the subjective probability distributions of Bayesian decision theory. Bayesian theory places a subjective distribution on the elements of a classical ",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36082#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "ec1dff3110e136aa",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:24.110323+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation -- by Oded Galor",
+    "authors": "",
+    "abstract": "Why haven't advances in AI accelerated aggregate productivity growth? Could an apparently stable balanced-growth regime conceal an impending phase transition that would trigger the Third Great Transition in human history, following the Neolithic and Industrial Revolutions? This research advances the hypothesis that the AI Revolution will unleash a phase transition in which the prevailing balanced-growth regime and its gravitational pull will vanish, while a radically faster growth trajectory will emerge as a new attractor, bringing about a profound metamorphosis of the growth process. It advances a dynamic theory of the AI Revolution in which a deceptively stable balanced-growth regime endogenously generates the conditions for its own demise. As diminishing returns to AI advances relative to the technological frontier align the growth rates of technological knowledge and AI capability, aggregate productivity growth may remain stable. Yet absolute AI capability advances relentlessly toward the cognitive threshold that unleashes autonomous AI-driven innovation, fundamentally transforming the engine of innovation. Recursive AI improvement propels the economy toward either a substantia",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36083#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "296fcc7e31f0ae70",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:25.634950+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending -- by Yuriy Gorodnichenko, Philipp Heil",
+    "authors": "",
+    "abstract": "Using a large survey, we provide new evidence on how households use generative AI for macroeconomic information and advice. In a randomized controlled trial, we generate exogenous variation in inflation expectations and in access to a conversation with an AI assistant, allowing us to study how interactions with AI shape behavioral responses to expectations. Respondents mostly ask about their household budgets, and the AI generally recommends cutting back on expenditures. We show that this advice changes how expectations translate into planned and actual spending, so the pass-through from beliefs to actions is malleable. At the same time, the conversation leaves respondents' uncertainty, narratives about inflation, and understanding of economic concepts largely unchanged, pointing to a distinct friction: households may know what will happen without knowing what to do about it.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36084#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "13b69af0060dc222",
+    "topics": [
+      "AI",
+      "行为研究",
+      "实验"
+    ],
+    "primary_topic": "AI",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:27.160564+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "All the President's Congressmen: Partisan Bias in Congressional Economic Speeches -- by Martin H. Saavedra",
+    "authors": "",
+    "abstract": "Casual observation suggests that politicians describe the economy using more positive language when their party controls the White House. This paper asks whether this phenomenon is new. Using over 150 years of data, I show that partisan bias in congressional speeches about the economy has existed for at least a century and increased during the 1950s. Republicans and Democrats, as well as members of the House and the Senate, exhibit similar levels of bias, and the bias persists after controlling for politicians' home-state political and economic environments. Partisan bias decreases with years in power, converging before the end of a second presidential term. Sentiment in congressional speeches is correlated with the business cycle, and sharing the president's party increases the sentiment of economic speeches by more than a recession decreases it.",
+    "keywords": [],
+    "url": "https://www.nber.org/papers/w36085#fromrss",
+    "source": "NBER Working Paper",
+    "publish_date": "",
+    "id": "571921aeee210d18",
+    "topics": [
+      "行为研究"
+    ],
+    "primary_topic": "行为研究",
+    "publish_date_norm": "",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:28.491496+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Banking across borders: where to lend from differs by sector",
+    "authors": "Swapan-Kumar Pradhan",
+    "abstract": "Where do globally active banks choose to lend from? We study the geography of crossborder bank lending using BIS international banking statistics that identify the parent-bank nationality, the location where cross-border claims are booked, and the borrower country.",
+    "keywords": [],
+    "url": "https://www.bis.org/publications/working-paper-1400-banking-across-borders-where-lend-differs-sector",
+    "source": "BIS Working Paper",
+    "publish_date": "2026-11-27T00:00:00Z",
+    "id": "7ee42465beb79704",
+    "topics": [
+      "银行"
+    ],
+    "primary_topic": "银行",
+    "publish_date_norm": "2026-11-27",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:29.673922+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Inflation expectations in the context of climate change and the green transition",
+    "authors": "Maarten van Rooij",
+    "abstract": "This paper studies how views on climate change shape household inflation expectations. Using a new representative survey of Dutch households, we elicit perceptions of climate change, the green transition and climate policies, and their expected effects on long-run inflation.",
+    "keywords": [],
+    "url": "https://www.bis.org/publications/working-paper-1399-inflation-expectations-context-climate-change-and-green-transition",
+    "source": "BIS Working Paper",
+    "publish_date": "2026-11-26T00:00:00Z",
+    "id": "cd33db1848a04917",
+    "topics": [
+      "其他"
+    ],
+    "primary_topic": "其他",
+    "publish_date_norm": "2026-11-26",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:30.948874+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "When the unthinkable happens: perceptions of monetary policy in tail events",
+    "authors": "Jasmine Xiao",
+    "abstract": "Focus Public perceptions of monetary policy play a central role in determining the effectiveness of policy actions. Despite central banks’ efforts to improve communication, the public has an incomplete understanding of how policymakers respond to economic shocks. This challenge becomes particularly acute during rare and severe shocks, or “tail events”, that fall outside past experience. In such circumstances, misperceptions about monetary policy can amplify economic fluctuations and undermine stabilisation efforts. In this paper we examine how public perceptions of monetary policy evolve following tail events and whether misperceptions can amplify and propagate their macroeconomic effects. Contribution We develop a dynamic stochastic general equilibrium model in which private agents – households and firms – have incomplete information about both the central bank’s response to inflation and the distribution of economic shocks. They simultaneously learn about monetary policy and the nature of shocks by observing economic outcomes. We examine how this learning process shapes inflation and output dynamics following large adverse oil supply shocks. We also test the relevance of this process using US data, estimating a nonlinear vector autoregression model with exogenous variables in which the effects of oil supply shocks depend on their size. This enables us to compare how small and large shocks affect views about monetary policy responsiveness, inflation expectations and macroeconomic outcomes. Findings We find that large adverse supply shocks lead private agents to underestimate how strongly the central bank responds to inflation. Because such shocks are rare, agents initially underestimate their likelihood and interpret part of the resulting inflation increase as evidence of a weaker monetary policy response. These misperceptions raise inflation expectations, generating persistent inflation and a temporary increase in output above its usual level. This is especially the case following large shocks, while small shocks have limited effects on agents’ beliefs. Evidence from US data supports these findings, showing that large oil supply shocks are associated with lower perceptions of monetary policy responsiveness, persistent inflation expectations and output overshooting. Our findings highlight the importance of central bank communication and credibility in stabilising expectations during tail events. ______________________________________________________________________ For webstaging purposes, please add: Abstract We study how public perceptions of monetary policy evolve when the economy experiences rare and severe supply shocks. When agents learn in real time about the distribution of the shocks and the monetary policy reaction function, they tend to underestimate the strength of the response to inflation following large but infrequent negative supply shocks. Embedding this mechanism in a general equilibrium model with learning, we show that it endogenously generates inflation dynamics persistently above target and temporary output overshooting after a tail event. Using U.S. data, we find empirical evidence supporting our model's predictions about the distinctive role of tail events in shaping policy perceptions and macroeconomic dynamics. Our findings indicate that public misperceptions can amplify and prolong the aggregate effects of tail events, potentially undermining central banks' stabilization efforts.",
+    "keywords": [],
+    "url": "https://www.bis.org/publications/working-paper-1398-when-unthinkable-happens-perceptions-monetary-policy-tail-events",
+    "source": "BIS Working Paper",
+    "publish_date": "2026-11-24T00:00:00Z",
+    "id": "4da053194923e78e",
+    "topics": [
+      "司法和执法",
+      "实证研究"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:32.265296+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "What Sustainability Disclosures Disclose",
+    "authors": "Hajin Kim, \nNingzi Li, \nRonen Feldman, \nYun Liu, \nYuval Feldman",
+    "abstract": "ABSTRACT Sustainability disclosures are the backbone of corporate sustainability efforts. If stakeholders want companies to compete over how “good” they are for society, they need a way to see what companies are doing and trying to do. But these disclosures have been widely criticized for their lack of credibility and comparability. To improve them, nonprofits and companies have developed voluntary reporting frameworks that many firms have now adopted and that have informed mandatory disclosure regulations. These critiques and regulatory debates have proceeded, however, without basic facts about what these disclosures contain and whether voluntary tools help. Answering these questions has been difficult because of the non‐standardized nature of these disclosures. This project overcomes these barriers through the use of large language models and provides the most comprehensive analysis of sustainability disclosures to date. We evaluate over 15,000 sustainability disclosure documents issued by more than 2100 Russell 3000 firms spanning 1998–2023. We construct measurable indicators based on characteristics that stakeholders have identified as relevant: specificity, quantitative eviden",
+    "keywords": [
+      "ORIGINAL ARTICLE"
+    ],
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jels.70048?af=R",
+    "source": "Journal of Empirical Legal Studies",
+    "publish_date": "Thu, 26 Nov 2026 19:08:33 -0800",
+    "id": "252ed60c1ac29b90",
+    "topics": [
+      "公司治理",
+      "AI",
+      "机器学习"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "2026-11-26",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:33.785144+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Corporate Organizational Structure and Decarbonization",
+    "authors": "Lukas Roth, Henri Servaes, Ane Tamayo",
+    "abstract": "We examine how organizational structure affects carbon emissions. Using the introduction of the Market Stability Reserve (MSR) in the EU Emissions Trading System (EU ETS), we show that more centralized firms reduce emissions more when increases in carbon prices make capital-intensive abatement economically viable. In particular, the decline in emissions is larger for installations linked to legal entities with larger portfolios of regulated installations and lower when the regulated installations are dispersed across more legal entities under the same ultimate owner. The results are stronger among organizations with layered ownership structures, ultimate owners located within the EU ETS, and in sectors where abatement requires coordinated capital investment. Overall, our evidence indicates that cap-and-trade systems are more effective when the organizational structure of the firm facilitates coordination. Corporate decarbonization is therefore not only a regulatory challenge, but also an organizational one.",
+    "keywords": [],
+    "url": "https://www.ecgi.global/publications/working-papers/corporate-organizational-structure-and-decarbonization",
+    "source": "European Corporate Governance Institute (ECGI) working paper",
+    "publish_date": "2026-11-24T18:53:39+00:00",
+    "id": "678b65cb42f471e6",
+    "topics": [
+      "绿色金融",
+      "公司治理"
+    ],
+    "primary_topic": "绿色金融",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:35.357855+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Oscillate Wildly: Delaware’s Borrowed Corporate Law and an Unstable SEC",
+    "authors": "Matteo Gatti",
+    "abstract": "U.S. corporate law has two main sources. Delaware and other states govern the corporation's internal affairs, especially fiduciary duties, while federal law governs disclosure, including in mergers and tender offers. The two are intertwined: important Delaware doctrines, such as Revlon, Corwin, and C & J Energy, and the safe harbors of SB 21 rely on federal inputs, from disclosure rules to the minimum tender offer period and exchange listing standards. Delaware's corporate law is thus borrowed in some important parts. The longstanding scholarly debate asks whether Washington and Delaware are partners or rivals, but it rests on two working assumptions: that federal intervention is episodic, arriving mostly after scandals, and that when Washington acts, it tends in practice to tighten standards that Delaware and other states let slip. Both assumptions seem to have failed. The SEC now answers to the President, a shift that Trump v. Slaughter made official, and it shows: in little more than a year, the agency has stopped policing shareholder proposals, halved the minimum period for friendly tender offers from twenty to ten business days, opened the door to mandatory arbitration of shar",
+    "keywords": [],
+    "url": "https://www.ecgi.global/publications/working-papers/oscillate-wildly-delawares-borrowed-corporate-law-and-an-unstable-sec",
+    "source": "European Corporate Governance Institute (ECGI) working paper",
+    "publish_date": "2026-11-24T05:40:54+00:00",
+    "id": "875d1c77a22521e4",
+    "topics": [
+      "公司并购",
+      "公司治理",
+      "金融监管"
+    ],
+    "primary_topic": "公司并购",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:36.785748+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Insider Trading Spillover",
+    "authors": "Geeyoung Min",
+    "abstract": "Federal insider trading liability can differ depending on who employs you. In SEC v. Panuwat, a federal district court reasoned that a violation of a company’s internal trading policy, standing alone, can establish the breach of duty required for federal liability. Although Panuwat is often framed as a debate over trading in competitors’ stock, that framing obscures a more systematic and fundamental shift embedded in the decision. The scope of federal insider trading law can now be defined by private corporate drafting choices at any time, potentially without notice, rulemaking, or judicial approval. This Article conceptualizes the systemic consequence of this shift as insider trading spillover, the process through which privately drafted trading prohibitions spill into federal enforcement and reshape the traditional contours of insider trading. The mechanism is particularly consequential because companies have long adopted expansive trading prohibitions that extend far beyond competitors’ stock to demonstrate preventive compliance efforts and thereby mitigate companies’ controlling person liability. Yet Panuwat transforms that defensive breadth into a freestanding enforcement hook",
+    "keywords": [],
+    "url": "https://www.ecgi.global/publications/working-papers/insider-trading-spillover",
+    "source": "European Corporate Governance Institute (ECGI) working paper",
+    "publish_date": "2026-11-24T05:36:09+00:00",
+    "id": "1c6132dbd79f5771",
+    "topics": [
+      "证券法",
+      "金融监管"
+    ],
+    "primary_topic": "证券法",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:38.202532+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Ideological Shareholder Litigation",
+    "authors": "Matteo Gatti, Roy Shapira",
+    "abstract": "Culture wars and political polarization have increasingly shaped Corporate America. In the 2020s, a new form of influence has emerged: ideological shareholder litigation. Advocacy organizations on both sides of the political spectrum buy shares in public companies and use corporate- and securities-law claims to challenge corporate positions on contested social and political issues: DEI, ESG, Pride campaigns, the Middle East conflict, climate change, board diversity, and more. These suits virtually never win on the merits, and most never survive the pleading stage. This is unsurprising. Corporate law is a doctrinal nonstarter for such a project: ideological shareholder litigation asks courts to intervene in corporate socio-political activity through a body of law built on deference to corporate insiders. The puzzle is why such litigation persists and proliferates. This Essay answers by shifting focus from legal wins and losses to impact in the court of public opinion and inside corporate boardrooms. Drawing on a hand-collected set of recent high-salience cases, we show that even losing suits can generate law-firm memoranda, D&O insurance guidance, business-media coverage, and donor-",
+    "keywords": [],
+    "url": "https://www.ecgi.global/publications/working-papers/ideological-shareholder-litigation",
+    "source": "European Corporate Governance Institute (ECGI) working paper",
+    "publish_date": "2026-11-24T05:31:34+00:00",
+    "id": "0501d877d8ac56fa",
+    "topics": [
+      "司法和执法"
+    ],
+    "primary_topic": "司法和执法",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:39.573669+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "The Activism Gap",
+    "authors": "Kobi Kastiel, Yaron Nili",
+    "abstract": "Activist hedge funds have become central players in U.S. capital markets, yet public discourse and policy debates have focused largely on activist engagements with large-cap public companies. Most activist engagements, however, do not target trillion-dollar companies or play out on the front pages of the financial press. Instead, they take place far from the spotlight in small-cap public companies, which comprise the majority of public companies in the United States. These companies operate in a markedly different governance environment—one characterized by limited analyst coverage, weak media scrutiny, low levels of institutional investor engagement, and diminished public and private enforcement. We term this striking difference the “Activism Gap.” This Article provides the first comprehensive analysis of hedge fund activism in small-cap companies. Drawing on a dataset of activist campaigns between 2015 and 2024, supplemented by qualitative interviews with market participants, the Article documents several core findings. First, hedge fund activism is prevalent in small-cap firms and accounts for a substantial share of all activist engagements. Second, activism in this segment is p",
+    "keywords": [],
+    "url": "https://www.ecgi.global/publications/working-papers/the-activism-gap",
+    "source": "European Corporate Governance Institute (ECGI) working paper",
+    "publish_date": "2026-11-24T05:26:33+00:00",
+    "id": "e6765ad6eede3738",
+    "topics": [
+      "非银机构"
+    ],
+    "primary_topic": "非银机构",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:41.038320+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "Delaware’s Incomplete Case for AI-Managed Companies",
+    "authors": "Christopher Bruner, Martin Petrin",
+    "abstract": "Following the June 2026 release of Delaware’s draft proposal for a new form of “Artificial Intelligence Company” (AIC), we now face the possibility that AI agents could soon be conducting business entirely on their own. This essay evaluates Delaware’s proposal and assesses the extraordinary practical and legal challenges that AI-managed companies would likely create. We begin with an overview of Delaware’s AIC proposal (section II), revealing the degree to which it deviates from historical governance models built upon human oversight of, and responsibility for, the conduct of business. We also consider Delaware’s apparent motivations for the proposal (section III), noting the absence of a clearly articulated account of the problems that this novel entity form would solve or the efficiencies or other benefits it is envisioned to achieve. The essay then assesses the considerable accountability problems (section IV) that the proposed entity would generate, followed by a discussion of regulatory safeguards that we believe could ameliorate some of these issues (section V). With this background in mind, the essay analyzes Delaware’s proposed regulatory sandbox (section VI), finding its p",
+    "keywords": [],
+    "url": "https://www.ecgi.global/publications/working-papers/delawares-incomplete-case-for-ai-managed-companies",
+    "source": "European Corporate Governance Institute (ECGI) working paper",
+    "publish_date": "2026-11-24T05:18:56+00:00",
+    "id": "ff6669d76937a0fb",
+    "topics": [
+      "AI"
+    ],
+    "primary_topic": "AI",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:42.282695+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
+  },
+  {
+    "title": "The Governance of AI Firms",
+    "authors": "Steen Thomsen",
+    "abstract": "The leading developers of artificial intelligence (AI) are among the most valuable and influential companies in the world, yet their corporate governance has received little attention in the literature on AI governance. We contribute to filling this gap by comparing the governance of four leading AI firms (OpenAI, Anthropic, SpaceX and Alphabet/Google) and, more briefly, Mistral, Meta and DeepSeek. Two observations stand out. First, the leading AI firms are all closely held or controlled through dual-class shares, which reflects a broader revival of founder control in tech firms. Second, the firms differ sharply in whether and how their stated purpose is protected. OpenAI is controlled by a nonprofit foundation, Anthropic by founders under a purpose trust with the right to elect a majority of the board, Alphabet by founders with conventional checks and balances, and SpaceX by a single founder with few checks. Purpose-protecting devices — public benefit corporation status, foundation control and purpose trusts — are imperfect and must cope with enormous challenges, but from a governance perspective they are a great deal better than complete autarchy (non-governance). The paper concl",
+    "keywords": [],
+    "url": "https://www.ecgi.global/publications/working-papers/the-governance-of-ai-firms",
+    "source": "European Corporate Governance Institute (ECGI) working paper",
+    "publish_date": "2026-11-24T04:46:57+00:00",
+    "id": "39bbb2d7501c8d0a",
+    "topics": [
+      "公司治理",
+      "AI"
+    ],
+    "primary_topic": "公司治理",
+    "publish_date_norm": "2026-11-24",
+    "week_of": "2026-11-30",
+    "date_added": "2026-11-30T09:25:43.549308+00:00",
+    "title_zh": "",
+    "abstract_zh": ""
   }
 ];
 window.LAST_REPORT = {
-  "period_start": "2026-11-16",
-  "period_end": "2026-11-23",
-  "trend_summary": "本期（2026-11-16 至 2026-11-23）共收录 59 篇新文章，覆盖来源 8 个。从主题分布看，其他（17篇）、公司治理（12篇）、司法和执法（10篇）、AI（5篇）、证券法（3篇）是本周最集中的研究领域。\n\n本周产出较多的来源包括：NBER Working Paper（21篇）、Harvard Law School Forum on Corporate Governance（15篇）、Columbia Law School Blogs (CLS Blue Sky Blog)（10篇），反映出这些机构在相关议题上的持续关注度。\n\n整体来看，本周研究议题横跨公司治理、金融监管、货币政策与金融市场等多个维度，既有聚焦具体政策评论与实务问题的博客类文章，也有采用实证方法、因果识别策略的学术工作论文，体现出商业法律与金融交叉领域研究方法的多样性。\n\n需要说明的是，由于本次为系统首次运行，数据库中尚无历史基线，因此本期报告呈现的是各数据源当前可获取的全部最新文章（而非严格意义上\"上次运行后新增\"的增量），后续每周运行将仅呈现真正的增量新文章。",
-  "generated_at": "2026-11-23 08:35:55"
+  "period_start": "2026-11-23",
+  "period_end": "2026-11-30",
+  "trend_summary": "本期（2026-11-23 至 2026-11-30）共收录 54 篇新文章，覆盖来源 7 个。从主题分布看，其他（19篇）、公司治理（8篇）、司法和执法（8篇）、绿色金融（5篇）、AI（3篇）是本周最集中的研究领域。\n\n本周产出较多的来源包括：NBER Working Paper（23篇）、Harvard Law School Forum on Corporate Governance（11篇）、European Corporate Governance Institute (ECGI) working paper（7篇），反映出这些机构在相关议题上的持续关注度。\n\n整体来看，本周研究议题横跨公司治理、金融监管、货币政策与金融市场等多个维度，既有聚焦具体政策评论与实务问题的博客类文章，也有采用实证方法、因果识别策略的学术工作论文，体现出商业法律与金融交叉领域研究方法的多样性。\n\n需要说明的是，由于本次为系统首次运行，数据库中尚无历史基线，因此本期报告呈现的是各数据源当前可获取的全部最新文章（而非严格意义上\"上次运行后新增\"的增量），后续每周运行将仅呈现真正的增量新文章。",
+  "generated_at": "2026-11-30 09:25:45"
 };

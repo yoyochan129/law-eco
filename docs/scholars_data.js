@@ -8195,6 +8195,20 @@ window.SCHOLARS_DATA = [
         "authors": "Isil Erel",
         "date": "",
         "abstract": "",
+        "url": "https://u.osu.edu/erel-koksal.1/files/2026/11/CV_Isil-Erel.pdf",
+        "scholar_name": "Isil Erel",
+        "category": "金融",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-11-30T09:23:20.478115+00:00",
+        "week_of": "2026-11-30",
+        "source_method": "faculty_citations"
+      },
+      {
+        "title": "Click here to download",
+        "authors": "Isil Erel",
+        "date": "",
+        "abstract": "",
         "url": "https://u.osu.edu/erel-koksal.1/files/2026/09/CV_Isil-Erel.pdf",
         "scholar_name": "Isil Erel",
         "category": "金融",
@@ -8313,20 +8327,6 @@ window.SCHOLARS_DATA = [
         "title_zh": "通过网上银行传导货币政策",
         "abstract_zh": "金融技术有潜力通过降低搜索成本和扩大银行市场来改变货币政策的传导。本文研究了网上银行对联邦基金利率变化的反应。我们发现联邦基金利率上调 100 个基点会导致",
         "date_added": "2026-07-28T22:03:28.086340+00:00",
-        "week_of": "2026-07-28",
-        "source_method": "nber_author"
-      },
-      {
-        "title": "Cross-Border Mergers and Acquisitions",
-        "authors": "Isil Erel, Yeejin Jang, Michael S. Weisbach",
-        "date": "October 2022",
-        "abstract": "One of the most consequential events in any firms lifetime is a major acquisition. Because of their importance, mergers and acquisitions (M&As) have been an enormous area of research. However, the vast majority of this research and survey papers summarizing this research have focused on domestic",
-        "url": "https://www.nber.org/papers/w30597",
-        "scholar_name": "Isil Erel",
-        "category": "金融",
-        "title_zh": "跨境并购",
-        "abstract_zh": "任何公司一生中最重要的事件之一就是重大收购。由于其重要性，并购 (M&A) 一直是一个巨大的研究领域。然而，绝大多数研究和总结这项研究的调查论文都集中在国内",
-        "date_added": "2026-07-28T22:03:28.341895+00:00",
         "week_of": "2026-07-28",
         "source_method": "nber_author"
       }
