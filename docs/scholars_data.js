@@ -10194,6 +10194,20 @@ window.SCHOLARS_DATA = [
     "tracking_status": "active",
     "literature": [
       {
+        "title": "The Price of a Liquidity Buffer: Evidence from the Liquidity Coverage Ratio",
+        "authors": "Rashad Ahmed",
+        "date": "",
+        "abstract": "",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7773000",
+        "scholar_name": "Rashad Ahmed",
+        "category": "金融",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-12-07T09:23:18.526156+00:00",
+        "week_of": "2026-12-07",
+        "source_method": "faculty_citations"
+      },
+      {
         "title": "Are Stablecoins and Bank Deposits Substitutes?",
         "authors": "Rashad Ahmed",
         "date": "",
@@ -10316,20 +10330,6 @@ window.SCHOLARS_DATA = [
         "title_zh": "我们通过估计稳定币市值对存款利率变化的半弹性来测试稳定币和银行存款是否具有替代性。使用适合 2019 年 1 月至 2025 年 6 月美国每周数据的当地预测，我们发现存款利率上升预示稳定币增速放缓",
         "abstract_zh": "",
         "date_added": "2026-07-30T21:17:47.405443+00:00",
-        "week_of": "2026-07-30",
-        "source_method": "faculty_citations"
-      },
-      {
-        "title": "On the Effectiveness of Foreign Exchange Reserves during the 2021-22 U.S. Monetary Tightening Cycle",
-        "authors": "Rashad Ahmed",
-        "date": "2021",
-        "abstract": "",
-        "url": "https://doi.org/10.1016/j.econlet.2023.111367",
-        "scholar_name": "Rashad Ahmed",
-        "category": "金融",
-        "title_zh": "论2021-22年美国货币紧缩周期中外汇储备的有效性",
-        "abstract_zh": "",
-        "date_added": "2026-07-30T21:17:44.804310+00:00",
         "week_of": "2026-07-30",
         "source_method": "faculty_citations"
       }
