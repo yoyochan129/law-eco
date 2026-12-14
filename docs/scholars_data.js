@@ -2070,6 +2070,20 @@ window.SCHOLARS_DATA = [
     "tracking_status": "active",
     "literature": [
       {
+        "title": "SSRN author page(Opens in a new tab)",
+        "authors": "Narine Lalafaryan",
+        "date": "",
+        "abstract": "",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4635056",
+        "scholar_name": "Narine Lalafaryan",
+        "category": "法学",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-12-14T15:10:55.704792+00:00",
+        "week_of": "2026-12-14",
+        "source_method": "faculty_citations"
+      },
+      {
         "title": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5331909",
         "authors": "Narine Lalafaryan",
         "date": "",
@@ -10194,6 +10208,20 @@ window.SCHOLARS_DATA = [
     "tracking_status": "active",
     "literature": [
       {
+        "title": "The Liberation Day Tariff Puzzle: Equity Rotation, not Flight from Treasuries",
+        "authors": "Rashad Ahmed",
+        "date": "",
+        "abstract": "",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7684058",
+        "scholar_name": "Rashad Ahmed",
+        "category": "金融",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-12-14T15:14:52.397981+00:00",
+        "week_of": "2026-12-14",
+        "source_method": "faculty_citations"
+      },
+      {
         "title": "The Price of a Liquidity Buffer: Evidence from the Liquidity Coverage Ratio",
         "authors": "Rashad Ahmed",
         "date": "",
@@ -10316,20 +10344,6 @@ window.SCHOLARS_DATA = [
         "title_zh": "基于法学硕士的稳定币播客调查",
         "abstract_zh": "",
         "date_added": "2026-07-30T21:17:46.266168+00:00",
-        "week_of": "2026-07-30",
-        "source_method": "faculty_citations"
-      },
-      {
-        "title": "We test whether stablecoins and bank deposits act as substitutes by estimating the semi-elasticity of stablecoin market capitalization to deposit rate changes. Using local projections fit to weekly U.S. data from January 2019 to June 2025, we find that deposit rate increases predict slower stablecoi",
-        "authors": "Rashad Ahmed",
-        "date": "2025",
-        "abstract": "",
-        "url": "https://sites.google.com/view/rashad-ahmed/research",
-        "scholar_name": "Rashad Ahmed",
-        "category": "金融",
-        "title_zh": "我们通过估计稳定币市值对存款利率变化的半弹性来测试稳定币和银行存款是否具有替代性。使用适合 2019 年 1 月至 2025 年 6 月美国每周数据的当地预测，我们发现存款利率上升预示稳定币增速放缓",
-        "abstract_zh": "",
-        "date_added": "2026-07-30T21:17:47.405443+00:00",
         "week_of": "2026-07-30",
         "source_method": "faculty_citations"
       }
