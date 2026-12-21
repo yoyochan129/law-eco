@@ -5703,6 +5703,34 @@ window.SCHOLARS_DATA = [
     "tracking_status": "active",
     "literature": [
       {
+        "title": "Managing and Innovating in Financial Services (PDF)",
+        "authors": "David S. Scharfstein",
+        "date": "",
+        "abstract": "",
+        "url": "https://www.hbs.edu/faculty/Profile%20Files/MIFS%20Syllabus%202020_16626d49-a7cd-462f-a9ac-116a2c9d12f4.pdf",
+        "scholar_name": "David S. Scharfstein",
+        "category": "金融",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-12-21T06:46:02.090586+00:00",
+        "week_of": "2026-12-21",
+        "source_method": "faculty_citations"
+      },
+      {
+        "title": "Outside Activities (PDF)",
+        "authors": "David S. Scharfstein",
+        "date": "",
+        "abstract": "",
+        "url": "https://www.hbs.edu/faculty/Profile%20Files/Outside%20Activities%2008-2023_466137ad-ca3a-47c3-b8ce-cd5f05484c3a.pdf",
+        "scholar_name": "David S. Scharfstein",
+        "category": "金融",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-12-21T06:46:02.417830+00:00",
+        "week_of": "2026-12-21",
+        "source_method": "faculty_citations"
+      },
+      {
         "title": "Private Credit and Financial Stability",
         "authors": "David S. Scharfstein",
         "date": "",
@@ -5811,34 +5839,6 @@ window.SCHOLARS_DATA = [
         "title_zh": "美元融资和全球银行的贷款行为",
         "abstract_zh": "",
         "date_added": "2026-07-30T21:13:21.516710+00:00",
-        "week_of": "2026-07-30",
-        "source_method": "faculty_citations"
-      },
-      {
-        "title": "\"Competing Rails for Cross-Border Payments: Banks, Fintechs and Stablecoins.\"",
-        "authors": "David S. Scharfstein",
-        "date": "",
-        "abstract": "",
-        "url": "https://www.hbs.edu/faculty/Pages/download.aspx?name=Du_Huang_Scharfstein_14Feb2016.pdf",
-        "scholar_name": "David S. Scharfstein",
-        "category": "金融",
-        "title_zh": "“跨境支付的竞争轨道：银行、金融科技和稳定币。”",
-        "abstract_zh": "",
-        "date_added": "2026-07-30T21:13:22.481505+00:00",
-        "week_of": "2026-07-30",
-        "source_method": "faculty_citations"
-      },
-      {
-        "title": "\"Private Credit and Financial Stability.\"",
-        "authors": "David S. Scharfstein",
-        "date": "",
-        "abstract": "",
-        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5930356",
-        "scholar_name": "David S. Scharfstein",
-        "category": "金融",
-        "title_zh": "“私人信贷和金融稳定。”",
-        "abstract_zh": "",
-        "date_added": "2026-07-30T21:13:23.596069+00:00",
         "week_of": "2026-07-30",
         "source_method": "faculty_citations"
       }
@@ -6162,6 +6162,20 @@ window.SCHOLARS_DATA = [
     "tracking_status": "active",
     "literature": [
       {
+        "title": "List of Outside Activities (PDF)",
+        "authors": "Samuel G. Hanson",
+        "date": "",
+        "abstract": "",
+        "url": "https://www.hbs.edu/faculty/Profile%20Files/Disclosure_statement_SH_0b571d0f-6a3d-4eb3-970f-ab7c61fbaa27.pdf",
+        "scholar_name": "Samuel G. Hanson",
+        "category": "金融",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-12-21T06:46:08.939552+00:00",
+        "week_of": "2026-12-21",
+        "source_method": "faculty_citations"
+      },
+      {
         "title": "\"Demand-and-Supply Imbalance Risk and Long-Term Swap Spreads.\"",
         "authors": "Samuel G. Hanson",
         "date": "",
@@ -6286,20 +6300,6 @@ window.SCHOLARS_DATA = [
         "date_added": "2026-07-30T21:13:58.613968+00:00",
         "week_of": "2026-07-30",
         "source_method": "faculty_citations"
-      },
-      {
-        "title": "\"The Federal Reserve's Balance Sheet as a Financial-Stability Tool.\"",
-        "authors": "Samuel G. Hanson",
-        "date": "",
-        "abstract": "",
-        "url": "https://www.hbs.edu/faculty/Pages/download.aspx?name=2016steingreenwoodhanson.pdf",
-        "scholar_name": "Samuel G. Hanson",
-        "category": "金融",
-        "title_zh": "“美联储的资产负债表作为金融稳定工具。”",
-        "abstract_zh": "",
-        "date_added": "2026-07-30T21:13:59.563953+00:00",
-        "week_of": "2026-07-30",
-        "source_method": "faculty_citations"
       }
     ]
   },
@@ -6314,6 +6314,20 @@ window.SCHOLARS_DATA = [
     "profile_url": "https://www.hbs.edu/faculty/Pages/profile.aspx?facId=333538",
     "tracking_status": "active",
     "literature": [
+      {
+        "title": "Risk and Return in Government Bonds",
+        "authors": "Matteo Leombroni, Carolin Pflueger, Adi Sunderam",
+        "date": "November 2026",
+        "abstract": "Does the compensation investors require for holding government bonds vary with their risk? We measure expected excess returns using market yields and professional forecasts of future yields, showing that they are tightly linked to a standard measure of risk: bonds betas with respect to the stock",
+        "url": "https://www.nber.org/papers/w35973",
+        "scholar_name": "Adi Sunderam",
+        "category": "金融",
+        "title_zh": "",
+        "abstract_zh": "",
+        "date_added": "2026-12-21T06:46:17.221664+00:00",
+        "week_of": "2026-12-21",
+        "source_method": "nber_author"
+      },
       {
         "title": "\"When Should Public Programs Be Privately Administered? Theory and Evidence from the Paycheck Protection Program.\"",
         "authors": "Adi Sunderam",
@@ -6437,20 +6451,6 @@ window.SCHOLARS_DATA = [
         "title_zh": "“货币市场基金改革建议的评估”。",
         "abstract_zh": "",
         "date_added": "2026-07-30T21:14:05.896322+00:00",
-        "week_of": "2026-07-30",
-        "source_method": "faculty_citations"
-      },
-      {
-        "title": "\"Money Creation and the Shadow Banking System.\"",
-        "authors": "Adi Sunderam",
-        "date": "",
-        "abstract": "",
-        "url": "https://www.hbs.edu/faculty/Pages/download.aspx?name=money_20140929.pdf",
-        "scholar_name": "Adi Sunderam",
-        "category": "金融",
-        "title_zh": "“货币创造和影子银行体系。”",
-        "abstract_zh": "",
-        "date_added": "2026-07-30T21:14:06.613892+00:00",
         "week_of": "2026-07-30",
         "source_method": "faculty_citations"
       }
